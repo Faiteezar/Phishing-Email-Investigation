@@ -1,0 +1,16 @@
+The email was identified as a phishing attempt based on several indicators:
+
+1. Sender Details:
+The sender’s email address appears suspicious because it closely resembles a legitimate PayPal domain but is slightly different. This is a common phishing technique used to trick users into trusting the email.
+
+2. Subject Line Urgency:
+The subject line creates a sense of fear and urgency by warning of suspicious activity on the account. This is designed to pressure the recipient into acting quickly without careful verification.
+
+3. Embedded Link:
+The embedded HTML link does not point to the official PayPal website. Instead, it redirects to a suspicious domain, which could be used to steal usernames and passwords.
+
+4. Time Pressure:
+The message imposes a strict 24-hour deadline, which is intended to rush the victim into clicking the link without thinking critically.
+
+
+These characteristics are consistent with common phishing techniques used to steal credentials.

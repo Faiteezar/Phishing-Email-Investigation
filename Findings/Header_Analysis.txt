@@ -1,0 +1,9 @@
+Email Header Analysis
+
+The email claims to originate from "PayPal Security" using the address security@paypaI.com. However, the domain contains a spoofed character where a capital "I" is used instead of a lowercase "L", indicating impersonation.
+
+The subject line uses urgency ("Urgent: Suspicious Activity Detected on Your Account") to pressure the recipient into immediate action, which is a common phishing tactic.
+
+The email is formatted as HTML, allowing attackers to embed malicious links disguised as legitimate actions.
+
+Due to the absence of full SMTP routing headers in this lab environment, analysis focused on visible header fields and content-based indicators.
